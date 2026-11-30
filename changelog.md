@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed (2026-11-30)
+
+- **CI:** the quality workflow's link check now checks only links inside the repository, as its name says, with
+  `.github/markdown-link-check-internal.json`. It used to follow external links too, so a passing 503 from
+  github.com failed a push; external links stay with the weekly link check, which reports without failing
+
 ### Changed (2026-11-12)
 
 - **Base image:** `myoung34/github-runner:latest` moved from Ubuntu 20.04 (Python 3.8) to Ubuntu 26.04 (Python 3.14);

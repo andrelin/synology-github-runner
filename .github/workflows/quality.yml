@@ -232,7 +232,7 @@ jobs:
             -not -path "./workspace/*" \
             -not -path "./cache/*" \
             -not -path "./.git/*" | \
-            xargs -I {} markdown-link-check {} --config .github/markdown-link-check.json
+            xargs -I {} markdown-link-check {} --config .github/markdown-link-check-internal.json
           echo "✓ All internal links are valid"
 
       - name: Spell check
