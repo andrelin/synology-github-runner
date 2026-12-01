@@ -1,5 +1,5 @@
 # Pinned by digest; Renovate proposes new digests
-FROM myoung34/github-runner:latest@sha256:f6c4b5506a471d6b37d185186b91d66abe8efd07ac42d36d2e1e04124f80083b
+FROM myoung34/github-runner:latest@sha256:b09d4c6371d944ccd2db7a9a5e4d658ad7728fd635775e725ce9a81a6c9e413e
 
 # Install Claude Code Review dependencies
 USER root
@@ -9,7 +9,7 @@ USER root
 RUN python3 -m venv --system-site-packages /opt/venv
 ENV PATH="/opt/venv/bin:$PATH"
 # renovate: datasource=pypi depName=anthropic
-RUN pip install --no-cache-dir anthropic==2.12.0
+RUN pip install --no-cache-dir anthropic==2.13.0
 
 # Copy initialization script
 COPY scripts/init-runner.sh /opt/init-runner.sh
