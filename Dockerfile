@@ -1,5 +1,5 @@
 # Pinned by digest; Renovate proposes new digests
-FROM myoung34/github-runner:latest@sha256:dab0621451440061ea21fd244fef5ce5de00b367eafbe39886b5242f23f49d00
+FROM myoung34/github-runner:latest@sha256:954af3161f59d9ebf743c31f9a9cc02a8aa83e1ffbe7029ec4f4c4b76ff00f26
 
 # Install Claude Code Review dependencies
 USER root
